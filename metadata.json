@@ -1,0 +1,8 @@
+{
+  "name": "Hi",
+  "description": "A modern, interactive single-page website to ask someone for friendship with a playful yet sincere story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
